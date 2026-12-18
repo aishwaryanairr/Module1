@@ -49,7 +49,7 @@ print(text.find("Python"))
 
 
 # 7️⃣ REPLACE
-print(text.replace("Python", "Java"))
+print(text.replace("w", "Java"))
 # Output: Hello Java Programming
 
 

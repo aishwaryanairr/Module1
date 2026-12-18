@@ -7,6 +7,8 @@ text = "PYTHON"
 # Negative:   -6  -5  -4  -3  -2  -1
 
 
+
+
 # 1️⃣ SINGLE POSITION — Indexing string[index]
 print(text[0])  # Positive index 0 → "P"
 print(text[3])  # Positive index 3 → "H"

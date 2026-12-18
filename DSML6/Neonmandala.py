@@ -23,9 +23,9 @@ board.hideturtle()
 # right(91) turns it 91 degrees -- 1 degree extra creates the spiral drift!
 # The for loop repeats 80 times, growing the distance each round.
 # colors[i % len(colors)] cycles through the color list endlessly.
-colors = ["red", "orange", "yellow", "lime", "cyan", "violet", "pink", "white"]
+a1 = ["red", "orange", "yellow", "lime", "cyan", "violet", "pink", "white"]
 for i in range(80):
-    board.color(colors[i % len(colors)])
+    board.color(a1[i % len(a1)])
     board.width(2)
     board.forward(i * 2)
     board.right(91)
@@ -65,5 +65,5 @@ for i in range(36):
     board.end_fill()
     board.right(10)
 
-# KEEP WINDOW OPEN
+# # KEEP WINDOW OPEN
 turtle.done()
